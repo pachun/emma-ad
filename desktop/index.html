@@ -545,6 +545,25 @@
         color: var(--ochre);
       }
 
+      .beta-notice {
+        background: var(--paper-sunk);
+        border-block: 1px solid var(--rule);
+      }
+
+      .beta-notice p {
+        padding-block: 0.95rem;
+        max-width: 46rem;
+        font-size: 1.0625rem;
+        line-height: 1.45;
+        color: var(--ink-soft);
+        text-wrap: pretty;
+      }
+
+      .beta-notice b {
+        font-weight: 600;
+        color: var(--ink);
+      }
+
       .screen {
         margin-block: clamp(2.5rem, 6vw, 4.5rem) clamp(3rem, 8vw, 6rem);
         border: 1px solid var(--rule);
@@ -595,6 +614,15 @@
         >
       </div>
     </header>
+
+    <aside class="beta-notice" aria-label="Beta notice">
+      <div class="spine">
+        <p>
+          <b>Beta.</b> Emma desktop works, but gets nowhere near the love the
+          iPhone app does.
+        </p>
+      </div>
+    </aside>
 
     <div class="spine">
       <section class="download">
@@ -704,10 +732,7 @@
         <p>Castle Labs</p>
         <nav>
           <a href="../privacy-policy.html">Privacy policy</a>
-          <a
-            href="https://status.emmaemail.app/"
-            target="_blank"
-            rel="noopener"
+          <a href="https://status.emmaemail.app/" target="_blank" rel="noopener"
             >Status</a
           >
           <a
@@ -716,6 +741,9 @@
             target="_blank"
             rel="noopener"
             >Discord</a
+          >
+          <a href="mailto:nick@emmaemail.app" data-track="Contact Clicked"
+            >Contact</a
           >
         </nav>
       </footer>
